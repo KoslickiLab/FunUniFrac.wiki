@@ -1,1 +1,6 @@
-Welcome to the FunUniFrac wiki!
+# Welcome to the FunUniFrac wiki!
+
+## Installation
+
+## Usage
+### 1. Create Functional Profile
