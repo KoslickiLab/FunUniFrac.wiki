@@ -33,6 +33,16 @@ bash reproducible-scripts/build_pairwise_KO_distance_matrix.sh
 ```
 Output saved as `./data/test_reproducibles/KO_scale_10_k_5_pw_dist.npy`
 
+**3 Assign branch lengths to the tree**
+
+## Create functional profiles
+**1. Sketch samples**
+
+Using the HMP data as an illustration.
+```
+
+```
+
 
 
 
